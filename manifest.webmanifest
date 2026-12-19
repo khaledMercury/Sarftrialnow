@@ -1,0 +1,17 @@
+{
+  "name": "SARF V2",
+  "short_name": "SARF",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#6d5efc",
+  "description": "Personal finance and life management",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

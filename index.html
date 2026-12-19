@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7fb"><meta name="description" content="SARF V2 — Personal finance and life management">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg">
+<link rel="stylesheet" href="./styles.css"><title>SARF V2</title>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar">
+  <a class="brand" href="#" aria-label="SARF home"><span class="brand-mark">S</span><span>SARF <small>V2</small></span></a>
+  <div class="top-actions"><button id="module-switch" class="switch" type="button">المالية <span>↔</span> الحياة</button><button id="lang-btn" class="icon-btn" aria-label="Change language">EN</button><button id="theme-btn" class="icon-btn" aria-label="Change theme">◐</button></div>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Main navigation">
+  <div class="side-label" data-i18n="workspace">مساحة العمل</div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="home"><span>⌂</span><b data-i18n="home">الرئيسية</b></button>
+    <button class="nav-item" data-page="finance"><span>◈</span><b data-i18n="finance">المالية</b></button>
+    <button class="nav-item" data-page="life"><span>▦</span><b data-i18n="life">الحياة</b></button>
+    <button class="nav-item" data-page="assistant"><span>✧</span><b data-i18n="assistant">مساعد SARF</b></button>
+    <button class="nav-item" data-page="settings"><span>⚙</span><b data-i18n="settings">الإعدادات</b></button>
+  </nav>
+  <div class="sidebar-note"><span class="status-dot"></span><span data-i18n="local">بياناتك محفوظة على هذا الجهاز</span></div>
+</aside>
+<main id="main" tabindex="-1">
+  <section id="page-home" class="page active" aria-busy="true"><div class="grid stats" aria-label="Loading SARF"><article class="card skeleton" style="height:112px"></article><article class="card skeleton" style="height:112px"></article><article class="card skeleton" style="height:112px"></article><article class="card skeleton" style="height:112px"></article></div><article class="card skeleton" style="height:230px"></article></section>
+  <section id="page-finance" class="page"></section>
+  <section id="page-life" class="page"></section>
+  <section id="page-assistant" class="page"></section>
+  <section id="page-settings" class="page"></section>
+</main>
+</div>
+<nav class="mobile-nav" id="mobile-nav">
+<button data-page="home" class="active">⌂<small data-i18n="home">الرئيسية</small></button><button data-page="finance">◈<small data-i18n="finance">المالية</small></button><button data-page="life">▦<small data-i18n="life">الحياة</small></button><button data-page="assistant">✧<small data-i18n="assistant">المساعد</small></button><button data-page="settings">⚙<small data-i18n="settings">الإعدادات</small></button>
+</nav>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><form method="dialog" id="modal-form"><div class="modal-head"><h2 id="modal-title"></h2><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="modal-body"></div><div class="modal-actions"><button class="btn ghost" value="cancel" data-i18n="cancel">إلغاء</button><button class="btn primary" id="modal-save" value="default" data-i18n="save">حفظ</button></div></form></dialog>
+<script type="module" src="./js/app.js"></script>
+</body></html>
